@@ -1,5 +1,5 @@
 ##Licenses
 HuBoard Enterprise Third Party Licenses.
 
-### Something Missing?
+### something missing?
 email support@huboard.com
