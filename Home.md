@@ -1,1 +1,2 @@
-Welcome to the huboard-enterprise-third-party-licenses wiki!
+##Licenses
+Links to the licenses and their types for the components used to run HuBoard Enterprise: 
