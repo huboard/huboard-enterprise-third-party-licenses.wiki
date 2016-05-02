@@ -1,6 +1,7 @@
 Download: https://mmonit.com/monit/#download  
 License: https://github.com/arnaudsj/monit/blob/master/LICENSE
 
+GNU General Public License version 3:
 ```
 /*
  * Copyright (C) 2011 Tildeslash Ltd. All rights reserved.
