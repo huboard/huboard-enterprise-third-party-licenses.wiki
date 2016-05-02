@@ -1,6 +1,7 @@
 Download: https://github.com/krishnasrinivas/wetty  
 License: https://github.com/krishnasrinivas/wetty/blob/master/LICENSE
 
+MIT License (MIT):
 ```
 The MIT License (MIT)
 
