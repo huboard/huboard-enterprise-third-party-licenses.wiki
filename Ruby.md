@@ -1,6 +1,7 @@
 Download: https://www.ruby-lang.org/en/downloads/  
 License: https://www.ruby-lang.org/en/about/license.txt
 
+2-clause BSDL:
 ```
 Ruby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.
 You can redistribute it and/or modify it under either the terms of the
