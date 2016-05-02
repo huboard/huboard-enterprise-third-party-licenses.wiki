@@ -1,6 +1,7 @@
 Download: http://nginx.org/en/download.html  
 License: http://nginx.org/LICENSE
 
+2-clause BSD-like license:
 ```
 /* 
  * Copyright (C) 2002-2016 Igor Sysoev
